@@ -8,15 +8,15 @@ export default function App() {
       <Shader>
         <LinearGradient
           angle={180}
-          center={{ x: 0.5, y: 0.5 }}
+          //center={{ x: 0.5, y: 0.5 }}
           colorA="#7d5fe0"
           colorB="#ffffff"
           colorSpace="oklab"
           edges="stretch"
           end={{ x: 1, y: 0.5 }}
-          endColor="#0000ff"
+          //endColor="#0000ff"
           start={{ x: 0, y: 0.5 }}
-          startColor="#1aff00"
+          //startColor="#1aff00"
         />
         <Dither
           id="idmgijmh7s6y9u9f0ao"
@@ -40,16 +40,16 @@ export default function App() {
         </Dither>
         <LinearGradient
           angle={0}
-          center={{ x: 0.5, y: 0.5 }}
+          //center={{ x: 0.5, y: 0.5 }}
           colorA="#7d5fe0"
           colorB="#ffffff"
           colorSpace="linear"
           edges="stretch"
           end={{ x: 1, y: 0.5 }}
-          endColor="#0000ff"
+          //endColor="#0000ff"
           maskSource="idmgijmh7s6y9u9f0ao"
           start={{ x: 0, y: 0.5 }}
-          startColor="#1aff00"
+          //startColor="#1aff00"
         />
       </Shader>
     </div>
